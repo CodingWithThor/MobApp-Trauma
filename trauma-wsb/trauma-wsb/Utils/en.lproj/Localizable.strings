@@ -1,0 +1,211 @@
+/*
+  Localizable.strings
+  trauma-wsb
+
+  Created by Marcin Klisz on 09/01/2025.
+
+*/
+
+// MARK: Home Screen
+"app_name" = "WtornaTrauma";
+"home_screen_navigate_to_survey_button" = "Start Assessment";
+"home_screen_continue_survey_button" = "Continue Assessment";
+"home_screen_recent_survey_button" = "Last assessment result";
+"home_screen_welcome_label" = "Welcome to the Wtorna Trauma app! \n Start a diagnosis, learn prevention strategies and find support to help you take better care of yourself and others.";
+"home_screen_limit_exceed_label" = "You can fill in only one survey per 24 hours";
+
+// MARK: More Screen
+"more_screen_footer" = "© Research Federation Of WSB-DSW Merito Universities";
+"more_screen_section_settings_label" = "Settings";
+"more_screen_dark_mode_toggle_label" = "Dark mode";
+"more_screen_change_language_button_label" = "Change language";
+"more_screen_section_about_project_label" = "About Project";
+"more_screen_terms_agreement_textlink_label" = "Terms of Service";
+"more_screen_certification_textlink_label" = "Certification";
+"more_screen_about_project_textlink_label" = "Project Description";
+"more_screen_section_more_label" = "More";
+"more_menu_rate_app_button" = "Rate app";
+"certification_info_main_text" = "Certification will be available after passing the process at the Ministry of Health.";
+
+// MARK: Project description
+"about_project_section_one" = "Secondary Traumatic Stress (STS) is recognized as an occupational hazard in providing services to individuals who have experienced trauma or suffer from serious illnesses.  The diagnosis of STS is mainly confirmed in first responders to trauma victims, primarily paramedics, social workers, and probation officers. It also occurs – albeit to a lesser extent – in psychotherapists.  Check your symptoms by taking short tests to detect symptoms in yourself.";
+"about_project_section_two" = "It is therefore extremely important to detect secondary traumatic stress early and to implement practices that mitigate its impact, thereby improving the quality and effectiveness of services for those who have experienced trauma. This is precisely the goal of the presented application.";
+"about_project_section_three" = "The program, implemented as the application \"When Others Trauma Becomes Your Own\", was prepared by two professors of psychology from Łódź, Prof. Zygfryd Juczyński and Prof. Nina Ogińska-Bulik. The authors conducted research on various groups of professionals providing services to trauma victims, aiming to determine the prevalence of secondary traumatic stress and identify its key determinants.";
+
+"about_project_sources_label" = "Research Basis and Sources";
+"about_project_sources_description" = "The results of the research are presented, among others, in the monograph “When the trauma of others becomes one's own” (PWN, 2020) by N. Ogińska-Bulik and Z. Juczynski, 2020 and in the works:";
+"about_project_sources_list_first" = "Secondary Traumatic Stress Inventory – modified version of the PTSD Checklist (PCL-5)";
+"about_project_sources_list_second" = "Emotional Sensitivity Scale – modification of Davis\' Interpersonal Reactivity Index; abbreviated version: M. Kaźmierczak, M. Plopa and S. Retowski, 2024";
+"about_project_sources_list_third" = "Cognitive Processing of Trauma Scale – adaptation by N. Ogińska-Bulik and Z. Juczyński, 2018, of the Cognitive Processing of Trauma Scale, Williams et al.";
+
+"about_project_ownership_label" = "Implementation and App Owner";
+"about_project_ownership_description" = "The conclusions of the research became the basis for the preparation of the corresponding program. The mobile application was prepared by a team of students from Merito University in Gdansk.";
+"about_project_ownership_textlink_label" = "Research Federation Of WSB-DSW Merito Universities";
+"about_project_ownership_textlink" = "The owner of the application is: ";
+
+"about_project_authors_server_side_team_section" = "Server-side team";
+"about_project_authors_ios_team_section" = "iOS team";
+"about_project_authors_android_team_section" = "Android team";
+"about_project_authors_section" = "Development team";
+"about_project_dev_team_description" = "The application was developed as part of diploma projects under the supervision of M.Sc. Grzegorz Piotrowski and M.Sc. Dariusz Kłos";
+
+// MARK: Personal Questionare
+"medical-rescuers" = "Medical rescuers";
+"nursing-staff" = "Nursing staff";
+"doctors" = "Doctors";
+"psychologists" = "Psychologists, psychotherapists";
+"police-officers" = "Police officers";
+"firefighters" = "Firefighters";
+"social-workers" = "Social workers";
+"probation-officers" = "Probation officers";
+"clergy" = "Clergy (prison chaplains, hospital chaplains, nuns caring for the disabled, the suffering, etc.)";
+"media-workers" = "Media professionals (journalists, reporters, TV reporters, as correspondents covering various tragedies and disasters)";
+"refugee-assistance" = "People assisting refugees, migrants";
+"questionare_personal_section_proffesion_question" = "Profession";
+
+"questionare_personal_section_location_question" = "Workplace – voivodeship";
+"dolnoslaskie" = "Lower Silesian";
+"kujawsko-pomorskie" = "Kuyavian-Pomeranian";
+"lubelskie" = "Lublin";
+"lubuskie" = "Lubusz";
+"lodzkie" = "Łódź";
+"malopolskie" = "Lesser Poland";
+"mazowieckie" = "Masovian Voivodeship";
+"opolskie" = "Opole";
+"podkarpackie" = "Subcarpathian";
+"podlaskie" = "Podlaskie";
+"pomorskie" = "Pomeranian";
+"slaskie" = "Silesian";
+"swietokrzyskie" = "Holy Cross Province";
+"warminsko-mazurskie" = "Warmian-Masurian";
+"wielkopolskie" = "Greater Poland";
+"zachodniopomorskie" = "West Pomeranian";
+
+"questionare_personal_section_gender_question" = "Gender";
+"questionare_personal_section_gender_male" = "Male";
+"questionare_personal_section_gender_female" = "Female";
+"questionare_personal_section_gender_other" = "I don't want to specify";
+
+// MARK: Survey Style selection
+"survey_style_selection_label" = "Choose how you want to answer questions:";
+"survey_style_selection_single" = "One question per screen";
+"survey_style_selection_three" = "Three questions per screen";
+"survey_style_selection_all" = "All questions per screen";
+
+// MARK: Survey description
+"survey_screen_description_header" = "In the app, you will find 3 Assessments:";
+"survey_screen_first_section_description" = "The first assessment examines the impact of working with individuals who have experienced trauma on your well-being. The results will help identify symptoms of secondary traumatic stress.\n\nThe assessment consists of 20 questions.\n\nFor each question, select one of the responses on a scale from 0 (not at all) to 4 (very much).";
+"survey_screen_second_section_description" = "The second assessment examines the influence of the helper\'s individual characteristics on the development of secondary traumatic stress, regardless of the specifics of the work performed. The results will help determine which traits predispose to the occurrence of this phenomenon. \n\nThe assessment consists of 15 questions.\n\nFor each question, select one of the responses on a scale from 0 (strongly disagree) to 4 (strongly agree).";
+"survey_screen_third_section_description" = "The third assessment examines strategies for coping with secondary traumatic stress. The results will help determine which stress management methods are most effective for you. \n\nThe assessment consists of 17 questions.\n\nFor each question, select one of the responses on a scale from 0 (strongly disagree) to 4 (strongly agree).";
+
+// MARK: Prgoress bar
+
+"progressBar_section_description_info" = "Section";
+"progressBar_section_accessibility_label" = "Section %1$@ out of %2$@";
+"progressBar_questions_accessibility_label" = "Question %1$@ out of %2$@";
+
+// MARK: Question Categories Result
+
+"question_category_intrusion" = "Intrusion";
+"question_category_avoidance" = "Avoidance";
+"question_category_negative_changes" = "Negative Changes";
+"question_category_increased_arousal" = "Hyperarousal Symptoms";
+"question_category_empathetic_concern" = "Empathetic Care";
+"question_category_personal_suffering" = "Personal Distress";
+"question_category_perspective_issues" = "Perspective Taking";
+"question_category_cognitive_restructuring" = "Cognitive Restructuring";
+"question_category_resolution_acceptance" = "Solution/Acceptance";
+"question_category_self_comparison_problems" = "Downward Comparison";
+"question_category_guilt_blame" = "Regret, Self-Blame";
+"question_category_denial" = "Denial";
+
+"question_category_overall_score_label" = "Obtained (Pts)";
+"question_category_average_score_label" = "Average (Pts)";
+
+"summary_screen_continiue_to_next_section" = "You finish %1$@ out of %2$@ sections. Do you whish to continiue?";
+"summary_screen_section_score" = "Your score:";
+"summary_screen_section_high_score_description" = "Wynik wysoki sugeruje duże prawdopodobieństwo występowania wtórnego stresu traumatycznego.";
+"summary_screen_section_low_score_description" = "Wynik niski sugeruje małe prawdopodobieństwo występowania wtórnego stresu traumatycznego";
+"summary_screen_section_medium_score_description" = "Wynik przeciętny sugeruje średnie prawdopodobieństwo występowania wtórnego stresu traumatycznego";
+"sumary_screen_score_description_expand_button" = "Detailed result";
+"section_score_low" = "Low";
+"section_score_medium" = "Medium";
+"section_score_high" = "High";
+
+"first_section_description" = "Test 1 - Intensification of secondary traumatic stress symptoms";
+"second_section_description" = "Test 2 - Empathy as a key element in the process of secondary trauma";
+"third_section_description" = "Test 3 - Ways of coping with trauma experienced by others";
+
+"categories_result_description_header" = "Description";
+
+
+"User_Terms_Agreement_read_request" = "Please read and accept the terms and conditions to continue.";
+"User_Terms_Agreement_agree" = "I Agree to the Terms and Conditions";
+"User_Terms_Agreement_continue" = "Continue";
+
+"alert_continue_button" = "Continue";
+"alert_close_form" = "Close Form";
+"alert_description" = "Closing form will result with losing all the progress";
+
+"summary_screen_survey_title" = "Test results from: %1$@";
+"summary_screen_continiue_to_next_section" = "You finish %1$@ out of %2$@ sections. Do you whish to continiue?";
+"summary_screen_section_high_score_description" = "A high score suggests a high probability of secondary traumatic stress.";
+"summary_screen_section_low_score_description" = "A low score sugests a low probability of secondary traumatic stress.";
+"summary_screen_section_medium_score_description" = "A average score sugests a average probability of second traumatic stress";
+
+"survey_thank_you_screen_main_text" = "Remember that early detection and prevention of symptoms is crucial to maintaining your mental health and professional effectiveness. If you have noticed severe symptoms, consider using available support programs and therapeutic interventions.";
+"survey_thank_you_title" = "Thanks for complete survey";
+"survey_thank_you_screen_footer" = "Results of this survey are available at section \"Results of a recent survey\". There you can check your answers and re-analyze them at any time.";
+"thank_you_screen_home_button_title" = "Home screen";
+"survey_section_description_footer" = "The survey is anonymous. Take a moment for thoughtful answers that best describe your experience.";
+"survey_question_view_next_button" = "Next";
+"survey_single_question_view_progress_label_format" = "Section %1$@: Question %2$@ out of %3$@";
+"survey_triple_questions_view_progress_label_format" = "Section %1$@: Question %2$@ - %3$@ out of %4$@";
+"survey_all_questions_view_progress_label_format" = "Section %1$@";
+"survey_section_description_begin_next_button" = "Start survey";
+"summary_screen_end_survey_button" = "End survey";
+"survey_thank_you_screen_title" = "Thanks for complete survey";
+
+"survey_screen_questions_description_format" = "The survey consists of %1$@ Questions";
+
+"survey_screen_first_section_title" = "Survey 1";
+"survey_screen_first_section_answers_description" = "For each question, choose one of the answers on a scale from 0 (not at all) to 4 (very strongly).";
+
+"survey_screen_second_section_title" = "Survey 2";
+"survey_screen_second_section_answers_description" = "For each question, choose one of the answers on a scale from 0 (completely disagree) to 4 (strongly agree).";
+
+"survey_screen_third_section_title" = "Survey 3";
+"survey_screen_third_section_answers_description" = "For each question, choose one of the answers on a scale from 0 (completely disagree) to 4 (strongly agree).";
+
+"question_category_intrusion_description" = "i.e., recurring, uncontrollable memories, distressing dreams related to the stressful event.";
+
+"question_category_avoidance_description" = "including unpleasant memories, thoughts or feelings, as well as external reminders of the event.";
+
+"question_category_negative_changes_description" = "that appeared or intensified after the traumatic event. This refers to persistent and overly negative beliefs and expectations about oneself, others, and the world, which elicit feelings of guilt as well as a persistently negative emotional state including fear, anger, terror, shame, and guilt.";
+
+"question_category_increased_arousal_description" = "that began or worsened after the event, manifesting as irritability or anger outbursts, risky or self-destructive behaviors, heightened vigilance, difficulty concentrating, falling asleep, or sleeping.";
+
+"question_category_empathetic_concern_description" = "refers to feelings oriented towards others, expressing tendencies of compassion and empathy towards people affected by misfortune.";
+
+"question_category_personal_suffering_description" = "measures self-oriented feelings, a tendency to experience fear, anxiety, distress, or discomfort in response to others negative experiences";
+
+"question_category_perspective_issues_description" = "reflects the ability and tendency to spontaneously adopt another\'s point of view in everyday situations. It measures the capacity to \'step outside of oneself\' during interactions with others.";
+
+"question_category_cognitive_restructuring_description" = "allows one to identify negative thoughts and replace them with more appropriate ones to reduce or eliminate the anxiety they cause.";
+
+"question_category_resolution_acceptance_description" = "expresses acknowledgment of the situation and efforts to learn to live with it, thus representing a functional behavior. Generally, acceptance is considered the opposite of denial.";
+
+"question_category_self_comparison_problems_description" = " a certain degree of reality distortion that, according to research, often yields positive effects by enabling individual adaptation. The downward comparison strategy may also, though to a lesser extent, protect against the development of secondary traumatic stress symptoms.";
+
+"question_category_guilt_blame_denial_joined_description" = "indicate negative cognitive processing. These are non-adaptive strategies associated with an intensification of secondary traumatic stress symptoms. Special attention should be paid to the role of regret, which, linked with self-blame, represents negative emotions. While regret expresses sadness from an inability to cope with the situation, self-blame is something more and may be associated with directing aggression towards oneself.";
+
+"question_category_guilt_blame_description" = "indicate negative cognitive processing. These are non-adaptive strategies associated with an intensification of secondary traumatic stress symptoms. Special attention should be paid to the role of regret, which, linked with self-blame, represents negative emotions. While regret expresses sadness from an inability to cope with the situation, self-blame is something more and may be associated with directing aggression towards oneself.";
+
+"question_category_denial_description" = "indicate negative cognitive processing. These are non-adaptive strategies associated with an intensification of secondary traumatic stress symptoms. Special attention should be paid to the role of regret, which, linked with self-blame, represents negative emotions. While regret expresses sadness from an inability to cope with the situation, self-blame is something more and may be associated with directing aggression towards oneself.";
+
+"answers_description_dialog_disclaimer" = "The questions relate to the experiences of the last month and are related to the work performed.";
+"answers_description_dialog_variations_label" = "For each question, choose one of the answers:";
+"answers_description_dialog_count_label" = "The survey consists of %1$@ questions";
+"frequency_badge_label" = "I take care of myself";
+
+"User_Terms_Agreement_ToC" = "User Terms Aggrement";

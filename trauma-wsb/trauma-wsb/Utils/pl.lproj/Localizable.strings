@@ -1,0 +1,302 @@
+/*
+  Localizable.strings
+  trauma-wsb
+
+  Created by Marcin Klisz on 09/01/2025.
+
+*/
+
+// MARK: Home Screen
+"home_screen_app_title" = "Wtórna Trauma";
+"home_screen_navigate_to_survey_button" = "Rozpocznij badanie";
+"home_screen_continue_survey_button" = "Kontynuuj badanie";
+"home_screen_recent_survey_button" = "Wynik ostatniego badania";
+"home_screen_welcome_label" = "Witamy w aplikacji Trauma!\nRozpocznij diagnozę, poznaj strategie profilaktyki i znajdź wsparcie, które pomoże Ci lepiej zadbać o siebie i innych.";
+"home_screen_limit_exceed_label" = "Badanie można wykonać raz na 24 godziny";
+
+// MARK: More screen
+"more_screen_footer" = "© Federacja Naukowa WSB-DSW Merito";
+"more_screen_section_settings_label" = "Ustawienia";
+"more_screen_dark_mode_toggle_label" = "Ciemny motyw";
+"more_screen_change_language_button_label" = "Zmień język";
+"more_screen_section_about_project_label" = "O projekcie";
+"more_screen_terms_agreement_textlink_label" = "Regulamin aplikacji";
+"more_screen_certification_textlink_label" = "Certyfikacja wyrobu medycznego";
+"more_screen_about_project_textlink_label" = "O projekcie";
+"more_screen_about_autors_textlink_label" = "Autorzy";
+"more_screen_section_more_label" = "Więcej";
+"more_menu_rate_app_button" = "Oceń aplikację";
+"certification_info_main_text" = "Certyfikacja będzie dostępna po przejściu procesu w Ministerstwie Zdrowia.";
+
+// MARK: Project description
+"about_project_section_one" = "Wtórny stres traumatyczny (WST) jest uznawany za ryzyko zawodowe w  świadczeniu usług dla osób, które doświadczyły traumy, cierpią z powodu  poważnych chorób. Diagnozę wtórnego stresu traumatycznego potwierdza się głównie u pracowników pierwszego kontaktu z ofiarami traumy, przede  wszystkim u ratowników medycznych, pracowników socjalnych czy kuratorów  sądowych. Występuje on również – choć w mniejszym stopniu – u  psychoterapeutów.";
+"about_project_section_two" = "Niezwykle ważnym staje się więc wczesne wykrywanie wtórnego stresu  traumatycznego i wdrożenie praktyk pozwalających na ograniczanie jego  wpływu, a tym samym poprawianie jakości i skuteczności usług dla osób,  które doświadczyły traumy. Taki jest właśnie cel prezentowanej aplikacji";
+"about_project_section_three" = "Program, wdrożony w postaci aplikacji „Kiedy trauma innych staje się własną”, został przygotowany przez dwoje łódzkich profesorów psychologii, prof. Zygfryda Juczyńskiego i prof. Ninę Ogińską-Bulik. Autorzy przeprowadzili badania różnych grup profesjonalistów świadczących usługi na rzecz ofiar traumy, których celem było ustalenie rozpowszechnienia wtórnego stresu traumatycznego i wyznaczenie jego istotnych uwarunkowań.";
+
+"about_project_sources_label" = "Podstawa merytoryczna i źródła";
+"about_project_sources_description" = "Wyniki badań zostały przedstawione m. in. w monografii „Kiedy trauma innych staje się własną” (PWN, 2020) N. Ogińska-Bulik i Z. Juczyński, 2020 oraz w pracach:";
+"about_project_sources_list_first" = "Inwentarz Wtórnego Stresu Traumatycznego – zmodyfikowana wersja Listy Objawów PTSD (PCL-5)";
+"about_project_sources_list_second" = "Skala Wrażliwości Emocjonalnej – modyfikacja Interpersonal Reactivity Index Davisa; wersja skrócona: M. Kaźmierczak, M. Plopa i S. Retowski, 2024";
+"about_project_sources_list_third" = "Skala Poznawczego Przetwarzania Traumy – adaptacja Cognitive Processing of Trauma Scale, Williams i in. N. Ogińska-Bulik i Z. Juczyński, 2018";
+
+"about_project_ownership_label" = "Realizacja i właściciel aplikacji";
+"about_project_ownership_description" = "Wnioski wynikające z badań stały się podstawą do przygotowania odpowiedniego programu. Aplikacja mobilna została przygotowana przez zespół studentów Uniwersytetu Merito w Gdańsku.";
+"about_project_ownership_textlink_label" = "Federacja Naukowa WSB-DSW Merito";
+"about_project_ownership_textlink" = "Właścicielem aplikacji jest";
+
+"about_project_authors_server_side_team_section" = "Zespół Server-side";
+"about_project_authors_ios_team_section" = "Zespół iOS";
+"about_project_authors_android_team_section" = "Zespół Android";
+"about_project_authors_section" = "Zespół projektowy";
+"about_project_dev_team_description" = "Aplikacja została wykonana w ramach prac dyplomowych pod kierownictwem mgr Grzegorza Piotrowskiego i mgr Dariusza Kłosa";
+
+// MARK: Personal Questionare
+"medical-rescuers" = "Ratownicy medyczni";
+"nursing-staff" = "Personel pielęgniarski";
+"doctors" = "Lekarze";
+"psychologists" = "Psychologowie, psychoterapeuci";
+"police-officers" = "Policjanci";
+"firefighters" = "Strażacy";
+"social-workers" = "Pracownicy socjalni";
+"probation-officers" = "Kuratorzy sądowi";
+"clergy" = "Osoby duchowne (kapelani więzienni, szpitalni, siostry zakonne opiekujące się niepełnosprawnymi, cierpiącymi itp.)";
+"media-workers" = "Pracownicy mass mediów (dziennikarze, reporterzy prasowi, tv, jako korespondenci relacjonujący różne tragedie i katastrofy)";
+"refugee-assistance" = "Osoby pomagające uchodźcom, migrantom";
+"questionare_personal_section_proffesion_question" = "Grupa zawodowa";
+
+"questionare_personal_section_location_question" = "Miejsce pracy – województwo";
+"dolnoslaskie" = "Dolnośląskie";
+"kujawsko-pomorskie" = "Kujawsko-Pomorskie";
+"lubelskie" = "Lubelskie";
+"lubuskie" = "Lubuskie";
+"lodzkie" = "Łódzkie";
+"malopolskie" = "Małopolskie";
+"mazowieckie" = "Mazowieckie";
+"opolskie" = "Opolskie";
+"podkarpackie" = "Podkarpackie";
+"podlaskie" = "Podlaskie";
+"pomorskie" = "Pomorskie";
+"slaskie" = "Śląskie";
+"swietokrzyskie" = "Świętokrzyskie";
+"warminsko-mazurskie" = "Warmińsko-Mazurskie";
+"wielkopolskie" = "Wielkopolskie";
+"zachodniopomorskie" = "Zachodniopomorskie";
+
+"questionare_personal_section_gender_question" = "Płeć";
+"questionare_personal_section_gender_male" = "Mężczyzna";
+"questionare_personal_section_gender_female" = "Kobieta";
+"questionare_personal_section_gender_other" = "Nie chcę podawać";
+
+// MARK: Survey Style selection
+"survey_style_selection_label" = "Wybierz w jaki sposób chcesz odpowiadać na pytania:";
+"survey_style_selection_single" = "Jedno pytanie na ekran";
+"survey_style_selection_three" = "Trzy pytania na ekran";
+"survey_style_selection_all" = "Wszystkie pytania na ekran";
+
+// MARK: Survey Description
+"survey_screen_description_header" = "W aplikacji znajdziesz 3 badania:";
+"survey_screen_first_section_description" = "Pierwsze badanie dotyczy wpływu pracy z osobami po doświadczeniach traumatycznych na Twoje samopoczucie. Wyniki pozwolą zidentyfikować objawy wtórnego stresu traumatycznego. \n\n\Badanie składa się z 20 pytań.\n\nDo każdego pytania wybierz jedną z odpowiedzi w skali od 0 (wcale) do 4 (bardzo mocno).";
+"survey_screen_second_section_description" = "Drugie badanie dotyczy wpływu indywidualnych cech osoby pomagającej na rozwój wtórnego stresu traumatycznego, niezależnie od specyfiki wykonywanej pracy. Wyniki pozwolą określić, które cechy predysponują do wystąpienia tego zjawiska.\n\nBadanie składa się z 15 pytań.\n\nDo każdego pytania wybierz jedną z odpowiedzi w skali od 0 (całkowicie się nie zgadzam) do 4 (zdecydowanie się zgadzam).";
+"survey_screen_third_section_description" = "Trzecie badanie dotyczy analizy strategii radzenia sobie z wtórnym stresem traumatycznym. Wyniki pozwolą określić, które metody radzenia sobie ze stresem są dla Ciebie najskuteczniejsze.\n\nBadanie składa się z 17 pytań.\n\nDo każdego pytania wybierz jedną z odpowiedzi w skali od 0 (całkowicie się nie zgadzam) do 4 (zdecydowanie się zgadzam).";
+
+// MARK: Survey Question Category Results
+
+"summary_screen_survey_title" = "Wynik badania z dnia: %1$@";
+"categories_result_description_header" = "Wyjaśnienie";
+
+"User_Terms_Agreement_ToC" = "Regulamin";
+"User_Terms_Agreement_read_request" = "Aby kontynuować, przeczytaj i zaakceptuj Regulamin.";
+"User_Terms_Agreement_agree" = "Zgadzam się na Warunki";
+"User_Terms_Agreement_continue" = "Kontynuuj";
+"progressBar_section_description_info" = "Sekcja";
+"progressBar_section_accessibility_label" = "Sekcja %1$@ z %2$@";
+"progressBar_questions_accessibility_label" = "Pytanie %1$@ z %2$@";
+"checkbox_accessibility_state_checked" = "Zaznaczony";
+"checkbox_accessibility_state_unChecked" = "Nie zaznaczony";
+"questionare_first_section_question_1" = "Występowały powtarzające się, przykre i niechciane wspomnienia stresujących zdarzeń moich podopiecznych?";
+"questionare_first_section_question_2" = "Te stresujące zdarzenia pojawiały się w moich snach?";
+"questionare_first_section_question_3" = "Wydawało mi się, jakbym sam/a przeżywał/a zdarzenia doświadczone przez moich podopiecznych?";
+"questionare_first_section_question_4" = "Odczuwałem/łam silne zdenerwowanie, gdy coś przypominało mi o tych zdarzeniach?";
+"questionare_first_section_question_5" = "Odczuwałem/łam silne reakcje fizyczne, gdy coś przypominało mi o tych zdarzeniach?";
+"questionare_first_section_question_6" = "Unikałem/łam wspomnień, myśli lub uczuć związanych ze stresującymi zdarzeniami moich podopiecznych?";
+"questionare_first_section_question_7" = "Unikałem/łam tego, co przypominało mi te zdarzenia?";
+"questionare_first_section_question_8" = "Miałem/łam kłopoty z przypomnieniem sobie ważnych szczegółów tych stresujących zdarzeń?";
+"questionare_first_section_question_9" = "W związku z tymi zdarzeniami pojawiły się u mnie negatywne przekonania o sobie, innych ludziach lub świecie?";
+"questionare_first_section_question_10" = "Obwiniałem/łam siebie za to, co się zdarzyło moim podopiecznym?";
+"questionare_first_section_question_11" = "Sam/a doświadczyłem/łam negatywnych uczuć, takich jak strach, przerażenie, gniew, poczucie winy lub wstydu?";
+"questionare_first_section_question_12" = "Przestały mnie interesować te formy aktywności, które do tej pory sprawiały mi przyjemność?";
+"questionare_first_section_question_13" = "Miałem/łam poczucie coraz większego dystansu lub odizolowania się od innych ludzi?";
+"questionare_first_section_question_14" = "Odczuwałem/łam trudności w przeżywaniu pozytywnych uczuć?";
+"questionare_first_section_question_15" = "Okazywałem/łam irytację, wybuchy złości lub zachowywałem/łam się agresywnie?";
+"questionare_first_section_question_16" = "Podejmowałem/łam nadmierne ryzyko lub robiłem/łam rzeczy, które mogłyby mi zaszkodzić?";
+"questionare_first_section_question_17" = "Pozostawałem/łam w stanie podwyższonej gotowości i czujności?";
+"questionare_first_section_question_18" = "Stałem/łam się bardziej nerwowy/a i podatny/a na zaskoczenie?";
+"questionare_first_section_question_19" = "Miałem/łam problemy z koncentracją uwagi?";
+"questionare_first_section_question_20" = "Miałem/łam kłopoty z zasypianiem lub ciągłością snu?";
+
+"questionare_second_section_question_1" = "Często zdarza mi się odczuwać czułość lub troskę w stosunku do ludzi, którym powiodło się gorzej ode mnie.";
+"questionare_second_section_question_2" = "Zanim ocenię czyjeś zachowanie, staram się zrozumieć jego przyczyny.";
+"questionare_second_section_question_3" = "W trudnych sytuacjach czuję się zalękniony/a i zagubiony/a.";
+"questionare_second_section_question_4" = "Staram się spojrzeć na nieporozumienie ze strony każdego z jego uczestników, zanim podejmę decyzję.";
+"questionare_second_section_question_5" = "Czuję niepokój, gdy widzę obok niespokojne twarze.";
+"questionare_second_section_question_6" = "Kiedy widzę człowieka wykorzystywanego, czuję swego rodzaju potrzebę zaopiekowania się nim.";
+"questionare_second_section_question_7" = "Gdy znajduję się w centrum sytuacji powodującej wiele emocji, czasami czuję się bezradny/a.";
+"questionare_second_section_question_8" = "Czasami próbuję lepiej zrozumieć moich przyjaciół, wyobrażając sobie, jak sytuacja wygląda z ich punktu widzenia.";
+"questionare_second_section_question_9" = "Cierpienie innych osób wymaga ode mnie współczucia i troski.";
+"questionare_second_section_question_10" = "Znajdowanie się w sytuacji napięcia emocjonalnego przeraża mnie.";
+"questionare_second_section_question_11" = "Zanim kogoś skrytykuję, staram się sobie wyobrazić, jak sam/a czułbym/abym się na jego miejscu.";
+"questionare_second_section_question_12" = "Określiłbym/abym siebie jako osobę o raczej miękkim sercu.";
+"questionare_second_section_question_13" = "Mam skłonności do utraty panowania nad sobą w trudnych sytuacjach.";
+"questionare_second_section_question_14" = "Wierzę, że każdy medal ma dwie strony i staram się uwzględnić obie.";
+"questionare_second_section_question_15" = "Jestem skłonny/a do uczuciowego angażowania się w problemy innych osób.";
+
+"questionare_third_section_question_1" = "Ostatecznie w tych doświadczeniach jest więcej dobrego, niż złego.";
+"questionare_third_section_question_2" = "Zdałem/łam sobie sprawę, jak sobie radzić z takimi wydarzeniami.";
+"questionare_third_section_question_3" = "Mówię sobie „to nie jest prawda”.";
+"questionare_third_section_question_4" = "Zostawiłem/łam te zdarzenia za sobą i działam dalej.";
+"questionare_third_section_question_5" = "Ogólnie rzecz biorąc czuję, że te problemy zostały rozwiązane.";
+"questionare_third_section_question_6" = "Pogodziłem/łam się z doświadczeniami moich podopiecznych.";
+"questionare_third_section_question_7" = "Często myślę, 'gdybym tylko zrobił/a coś innego' w sprawie moich podopiecznych.";
+"questionare_third_section_question_8" = "Winię siebie za to, co się stało z moimi podopiecznymi.";
+"questionare_third_section_question_9" = "Nie wierzę, że to się naprawdę im przytrafiło.";
+"questionare_third_section_question_10" = "Żałuję, że nie poradziłem/łam sobie z problemami moich podopiecznych w inny sposób.";
+"questionare_third_section_question_11" = "Inni ludzie przeżyli jeszcze gorsze rzeczy.";
+"questionare_third_section_question_12" = "Działam tak, jakby te wydarzenia nigdy się nie wydarzyły.";
+"questionare_third_section_question_13" = "Chociaż doświadczenia moich podopiecznych były trudne, to myślę, że mogło być gorzej.";
+"questionare_third_section_question_14" = "Uważam, że sytuacja moich podopiecznych nie jest taka zła, w porównaniu do sytuacji innych ludzi.";
+"questionare_third_section_question_15" = "Dostrzegam pozytywne strony tych wydarzeń.";
+"questionare_third_section_question_16" = "W tych wydarzeniach potrafiłem/łam znaleźć coś, co wyszło mi na dobre.";
+"questionare_third_section_question_17" = "Udaję, że tak naprawdę to się nie przydarzyło moim podopiecznym.";
+
+"questionare_first_section_answer_1" = "wcale";
+"questionare_first_section_answer_2" = "nieznacznie";
+"questionare_first_section_answer_3" = "umiarkowanie";
+"questionare_first_section_answer_4" = "znacznie";
+"questionare_first_section_answer_5" = "bardzo mocno";
+
+"questionare_second_section_answer_1" = "całkowicie się nie zgadzam";
+"questionare_second_section_answer_2" = "raczej się nie zgadzam";
+"questionare_second_section_answer_3" = "trudno powiedzieć";
+"questionare_second_section_answer_4" = "raczej się zgadzam";
+"questionare_second_section_answer_5" = "zdecydowanie się zgadzam";
+
+"questionare_third_section_answer_1" = "zdecydowanie nie zgadzam się";
+"questionare_third_section_answer_2" = "umiarkowanie nie zgadzam się";
+"questionare_third_section_answer_3" = "trochę nie zgadzam się";
+"questionare_third_section_answer_4" = "ani się zgadzam, ani nie zgadzam";
+"questionare_third_section_answer_5" = "trochę zgadzam się";
+"questionare_third_section_answer_6" = "umiarkowanie zgadzam się";
+"questionare_third_section_answer_7" = "zdecydowanie zgadzam się";
+
+
+
+"alert_continue_button" = "Kontynuj";
+"alert_close_form" = "Wyjdź";
+"alert_description" = "Czy napewno chcesz zakończyć badanie?";
+
+"Settings_button" = "Ustawienia systemowe języka";
+"MoreView" = "Więcej";
+"Dev_team" = "Zespół Developerski";
+"Settings_title" = "Ustawienia";
+
+"summary_screen_start_form_button" = "Rozpocznij badanie";
+"summary_screen_close_survey_button" = "Wyjdź";
+"summary_screen_continue_survey_button" = "Dalej";
+
+"summary_screen_continiue_to_next_section" = "Sekcja %1$@ na %2$@ została ukończona. Czy chcesz kontynuować?";
+"summary_screen_section_score" = "Otrzymałeś wynik:";
+"summary_screen_section_high_score_description" = "Wynik wysoki sugeruje duże prawdopodobieństwo występowania wtórnego stresu traumatycznego.";
+"summary_screen_section_low_score_description" = "Wynik niski sugeruje małe prawdopodobieństwo występowania wtórnego stresu traumatycznego";
+"summary_screen_section_medium_score_description" = "Wynik przeciętny sugeruje średnie prawdopodobieństwo występowania wtórnego stresu traumatycznego";
+"sumary_screen_score_description_expand_button" = "Szczegółowy wynik";
+"section_score_low" = "Niski";
+"section_score_medium" = "Średni";
+"section_score_high" = "Wysoki";
+
+
+"app_name" = "Wtórna Trauma";
+"survey_thank_you_screen_main_text" = "Pamiętaj, że wczesne wykrywanie i zapobieganie objawom jest kluczowe dla zachowania Twojego zdrowia psychicznego i efektywności zawodowej. Jeśli zauważyłeś u siebie silne objawy, rozważ skorzystanie z dostępnych programów wsparcia i interwencji terapeutycznych.";
+"survey_thank_you_screen_title" = "Dziękujemy za wypełnienie badania !";
+"survey_thank_you_screen_footer" = "Wyniki tego badania są dostępne w sekcji \"Wyniki ostatniego badania\". Możesz tam w każdej chwili sprawdzić swoje odpowiedzi oraz dokonać ponownej analizy.";
+"thank_you_screen_home_button_title" = "Ekran główny";
+"survey_section_description_footer" = "Badanie jest anonimowe. Poświęć chwilę na przemyślane odpowiedzi, które najlepiej opisują Twoje doświadczenia";
+"survey_single_question_view_progress_label_format" = "Sekcja %1$@: Pytanie %2$@ z %3$@";
+"survey_triple_questions_view_progress_label_format" = "Sekcja %1$@: Pytania %2$@ - %3$@ z %4$@";
+"survey_all_questions_view_progress_label_format" = "Sekcja %1$@";
+"survey_section_description_begin_next_button" = "Rozpocznij badanie";
+"summary_screen_end_survey_button" = "Zakończ badanie";
+"survey_question_view_next_button" = "Następny";
+
+"survey_screen_questions_description_format" = "Badanie składa się z %1$@ Pytań";
+
+"survey_screen_first_section_title" = "Badanie 1";
+"survey_screen_first_section_answers_description" = "Do każdego pytania wybierz jedną z odpowiedzi w skali od 0 (wcale) do 4 (bardzo mocno)";
+
+"survey_screen_second_section_title" = "Badanie 2";
+"survey_screen_second_section_description" = "Zaraz rozpocznie się część II – Profilaktyczna, opiera się na założeniu, że oprócz czynników związanych z charakterem wykonywanej pracy, kluczowy wpływ na rozwój wtórnego stresu traumatycznego mają indywidualne cechy osoby pomagającej.";
+"survey_screen_second_section_answers_description" = "Do każdego pytania wybierz jedną z odpowiedzi w skali od 0 (całkowicie się nie zgadzam) do 4 (zdecydowanie się zgadzam)";
+
+"survey_screen_third_section_title" = "Badanie 3";
+"survey_screen_third_section_description" = "Zaraz rozpocznie się część II – Profilaktyczna, opiera się na założeniu, że oprócz czynników związanych z charakterem wykonywanej pracy, kluczowy wpływ na rozwój wtórnego stresu traumatycznego mają indywidualne cechy osoby pomagającej.";
+"survey_screen_third_section_answers_description" = "Do każdego pytania wybierz jedną z odpowiedzi w skali od 0 (zdecydowanie nie zgadzam się) do 7 (zdecydowanie zgadzam się)";
+
+"question_category_intrusion" = "Intruzja";
+"question_category_avoidance" = "Uporczywe unikanie bodźców";
+"question_category_negative_changes" = "Negatywne zmiany w sferze poznawczej i/lub emocjonalnej";
+"question_category_increased_arousal" = "Objawy wzmożonego pobudzenia i reaktywności";
+"question_category_empathetic_concern" = "Empatyczna troska";
+"question_category_personal_suffering" = "Osobista przykrość";
+"question_category_perspective_issues" = "Przyjmowanie perspektywy";
+"question_category_cognitive_restructuring" = "Restrukturyzacja poznawcza";
+"question_category_resolution_acceptance" = "Rozwiązanie/Akceptacja";
+"question_category_self_comparison_problems" = "Porównywanie w dół";
+"question_category_guilt_blame" = "Żal, obwinianie siebie";
+"question_category_denial" = "Zaprzeczenie";
+
+"question_category_overall_score_label" = "Uzyskano (Pkt)";
+"question_category_average_score_label" = "Średnia (Pkt)";
+"more_menu_rate_app_button" = "Oceń aplikację";
+"about_project_section_one" = "Wtórny stres traumatyczny (WST) jest uznawany za ryzyko zawodowe w  świadczeniu usług dla osób, które doświadczyły traumy, cierpią z powodu  poważnych chorób. Diagnozę wtórnego stresu traumatycznego potwierdza się głównie u pracowników pierwszego kontaktu z ofiarami traumy, przede  wszystkim u ratowników medycznych, pracowników socjalnych czy kuratorów  sądowych. Występuje on również – choć w mniejszym stopniu – u  psychoterapeutów.";
+"about_project_section_two" = "Niezwykle ważnym staje się więc wczesne wykrywanie wtórnego stresu  traumatycznego i wdrożenie praktyk pozwalających na ograniczanie jego  wpływu, a tym samym poprawianie jakości i skuteczności usług dla osób,  które doświadczyły traumy. Taki jest właśnie cel prezentowanej aplikacji";
+"about_project_section_three" = "Program, wdrożony w postaci aplikacji „Kiedy trauma innych staje się własną”, został przygotowany przez dwoje łódzkich profesorów psychologii, prof. Zygfryda Juczyńskiego i prof. Ninę Ogińską-Bulik. Autorzy przeprowadzili badania różnych grup profesjonalistów świadczących usługi na rzecz ofiar traumy, których celem było ustalenie rozpowszechnienia wtórnego stresu traumatycznego i wyznaczenie jego istotnych uwarunkowań.";
+"about_project_textlink_label" = "Podstawa merytoryczna i źródła";
+"authors_navigation_title" = "Autorzy Projektu";
+"authors_server_side_team_section" = "Zespół server side";
+"authors_ios_team_section" = "Zespół iOS";
+"authors_android_team_section" = "Zespół android";
+"authors_leaders_section" = "Kierowinicy projektu";
+"more_screen_section_settings_label" = "Ustawienia";
+"more_screen_dark_mode_toggle_label" = "Ciemny motyw";
+"more_screen_change_language_button_label" = "Zmień język";
+"more_screen_section_about_project_label" = "O projekcie";
+"more_screen_terms_agreement_textlink_label" = "Regulamin aplikacji";
+"more_screen_certification_textlink_label" = "Certyfikacja wyrobu medycznego";
+"more_screen_about_project_textlink_label" = "O projekcie";
+"more_screen_about_autors_textlink_label" = "Autorzy";
+"more_screen_section_more_label" = "Więcej";
+"more_menu_rate_app_button" = "Oceń aplikację";
+"certification_info_main_text" = "Certyfikacja będzie dostępna po przejściu procesu w Ministerstwie Zdrowia.";
+
+
+"question_category_intrusion_description" = "czyli nawracające, niekontrolowane wspomnienia, dręczące sny dotyczące stresującego zdarzenia.";
+"question_category_avoidance_description" = "związanych z traumą, zarówno przykrych wspomnień, myśli lub uczuć, jak i zewnętrznych bodźców przypominających wydarzenie";
+"question_category_negative_changes_description" = "które pojawiły się lub nasiliły po wydarzeniu traumatycznym. Chodzi o trwałe i nadmiernie negatywne przekonania i oczekiwania dotyczące siebie, innych i świata, co wywołuje poczucie winy oraz trwale negatywny stan emocjonalny obejmujący strach, złość, przerażenie, wstyd, poczucie winy";
+"question_category_increased_arousal_description" = "które zaczęły się lub nasiliły po tym wydarzeniu w postaci drażliwości lub wybuchów złości, zachowań ryzykanckich lub autodestrukcyjnych, wzmożonej czujności, trudności z koncentracją, zasypianiem lub snem.";
+"question_category_empathetic_concern_description" = "odnosi się do uczuć „zorientowanych na innych”, wyraża skłonności do współczucia i współodczuwania w stosunku do ludzi dotkniętych niepowodzeniem.";
+"question_category_personal_suffering_description" = "mierzy uczucia „zorientowane na siebie”, skłonność do przeżywania strachu, niepokoju, przykrości czy dyskomfortu w odpowiedzi na silne negatywne doświadczenia innych ludzi.";
+"question_category_perspective_issues_description" = "odzwierciedla umiejętność oraz skłonność do spontanicznego przyjmowania cudzego punktu widzenia w codziennych sytuacjach życiowych. Mierzy zdolność do „wyjścia poza własne ja” podczas komunikowania się z innymi ludźmi.";
+"question_category_cognitive_restructuring_description" = "pozwala zidentyfikować swoje negatywne myśli i zastąpić je bardziej odpowiednimi, aby zmniejszyć lub wyeliminować niepokój, jaki wywołują w nas.";
+"question_category_resolution_acceptance_description" = " wyraża uznanie zaistniałej sytuacji i podejmowanie wysiłków zmierzających do uczenia się, jak z tym żyć, jest więc zachowaniem funkcjonalnym. Na ogół akceptacja traktowana jest jako przeciwieństwo zaprzeczania";
+"question_category_self_comparison_problems_description" = " w pewnym stopniu zakłamywanie rzeczywistości, które – jak wynika z badań – nierzadko przynosi pozytywne efekty umożliwiając jednostce adaptację. Strategia porównywania w dół może także, choć w mniejszym stopniu, chronić przed rozwojem objawów wtórnego stresu traumatycznego";
+"question_category_guilt_blame_denial_joined_description" = "wskazują na negatywne przetwarzanie poznawcze. Są to więc strategie nieadaptacyjne, które wiążą się z nasileniem objawów wtórnego stresu traumatycznego. Szczególną uwagę warto zwrócić na znaczenie strategii żalu, który powiązany z obwinianiem siebie reprezentuje emocje negatywne. O ile jednak żal wyraża smutek wynikający z nieporadzeniem sobie z doznaną sytuacją, to obwinianie siebie jest czymś więcej i może być powiązane z kierowaniem agresji do siebie.";
+"question_category_guilt_blame_description" = "wskazują na negatywne przetwarzanie poznawcze. Są to więc strategie nieadaptacyjne, które wiążą się z nasileniem objawów wtórnego stresu traumatycznego. Szczególną uwagę warto zwrócić na znaczenie strategii żalu, który powiązany z obwinianiem siebie reprezentuje emocje negatywne. O ile jednak żal wyraża smutek wynikający z nieporadzeniem sobie z doznaną sytuacją, to obwinianie siebie jest czymś więcej i może być powiązane z kierowaniem agresji do siebie.";
+"question_category_denial_description" = "wskazują na negatywne przetwarzanie poznawcze. Są to więc strategie nieadaptacyjne, które wiążą się z nasileniem objawów wtórnego stresu traumatycznego. Szczególną uwagę warto zwrócić na znaczenie strategii żalu, który powiązany z obwinianiem siebie reprezentuje emocje negatywne. O ile jednak żal wyraża smutek wynikający z nieporadzeniem sobie z doznaną sytuacją, to obwinianie siebie jest czymś więcej i może być powiązane z kierowaniem agresji do siebie.";
+
+
+"first_section_description" = "Badanie 1 - Nasilenie objawów wtórnego stresu traumatycznego";
+"second_section_description" = "Badanie 2 - Empatia jako kluczowy element procesu wtórnej traumy";
+"third_section_description" = "Badanie 3 - Sposoby raczenia sobie z traumą doświadczoną przez innych";
+"answers_description_dialog_disclaimer" = "Pytania dotyczą doświadczeń z ostatniego miesiąca i są związane z wykonywaną pracą.";
+"answers_description_dialog_variations_label" = "Do każdego pytania wybierz jedną z odpowiedzi:";
+"answers_description_dialog_count_label" = "Badanie składa się z %1$@ pytań";
+"frequency_badge_label" = "Dbam o siebie";

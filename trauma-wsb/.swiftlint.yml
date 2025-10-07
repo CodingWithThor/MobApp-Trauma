@@ -1,0 +1,54 @@
+disabled_rules:
+  - todo
+  - control_statement
+opt_in_rules:
+  - empty_count
+  - trailing_closure
+
+analyzer_rules: 
+  - explicit_self
+
+included: 
+  - Sources
+  - trauma-wsb
+excluded:
+  - Carthage
+  - Pods
+  - Sources/ExcludedFolder
+  - Sources/ExcludedFile.swift
+  - Sources/*/ExcludedFile.swift
+
+allow_zero_lintable_files: false
+
+strict: false
+
+check_for_updates: true
+
+force_cast: warning
+force_try:
+  severity: warning
+
+line_length:
+  warning: 150
+  ignores_comments: true
+
+vertical_whitespace:
+  max_empty_lines: 2
+
+type_body_length:
+  warning: 300
+  errror: 400
+
+file_length:
+  warning: 500
+  error: 1200
+
+type_name:
+  min_length: 4
+  max_length: 50
+
+identifier_name:
+  min_length: 4
+  max_length: 42
+
+reporter: "xcode"
